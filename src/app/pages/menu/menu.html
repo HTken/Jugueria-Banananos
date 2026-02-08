@@ -1,0 +1,48 @@
+<div class="menu-page">
+  <header class="menu-header">
+    <div class="header-content">
+      <h1>🍹 Carta <span>Bananos</span></h1>
+      <p>Los mejores jugos y sándwiches de Chosica</p>
+    </div>
+  </header>
+
+  <nav class="categories-nav">
+    <button class="cat-btn active">Todo</button>
+    <button class="cat-btn">Jugos</button>
+    <button class="cat-btn">Sándwiches</button>
+  </nav>
+
+  <main class="menu-container">
+    <div class="grid-productos">
+      @for (producto of productos; track producto.id) {
+        <div class="product-card">
+          <div class="card-image">
+            <span class="category-badge">{{ producto.categoria }}</span>
+            
+            @if (producto.imagen) {
+              <img [src]="'assets/img/' + producto.imagen" 
+                   [alt]="producto.nombre"
+                   (error)="imagenError($event)"> 
+            } @else {
+              <div class="placeholder-img">🥤</div>
+            }
+          </div>
+          
+          <div class="card-info">
+            <h3>{{ producto.nombre }}</h3>
+            <p>{{ producto.descripcion }}</p>
+            
+            <div class="card-footer">
+              <span class="precio">S/ {{ producto.precio.toFixed(2) }}</span>
+              <button class="btn-add" (click)="verificarRegistro()">
+                <span class="icon">+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      } @empty {
+        <div class="loading-msg">Cargando la deliciosa carta... 🍌</div>
+      }
+    </div>
+  </main>
+</div>

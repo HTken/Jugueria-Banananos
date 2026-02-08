@@ -1,0 +1,123 @@
+// Variables Bananos
+$primary-yellow: #FFD200;
+$dark-text: #2D2D2D;
+$bg-color: #fcfcfc;
+
+.menu-page {
+  background-color: $bg-color;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif; // O la que prefieras
+}
+
+.menu-header {
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+
+  h1 {
+    font-size: 2.5rem;
+    color: $dark-text;
+    span { color: $primary-yellow; }
+  }
+}
+
+.categories-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  
+  .cat-btn {
+    border: none;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    
+    &.active {
+      background: $primary-yellow;
+      color: $dark-text;
+    }
+  }
+}
+
+.menu-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid-productos {
+  display: grid;
+  // Responsivo: Automático según el tamaño de pantalla
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.04);
+  transition: transform 0.3s ease;
+
+  &:hover { transform: translateY(-10px); }
+
+  .card-image {
+  height: 200px; // Altura fija para que todas las tarjetas sean iguales
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #fffbe6; // Fondo amarillo suave mientras carga
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // Esto hace que la imagen llene el espacio sin estirarse
+    transition: transform 0.3s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.1); // Efecto de zoom pro al pasar el mouse
+  }
+
+  .placeholder-img {
+    font-size: 3rem;
+    // Solo se verá si la imagen falla al cargar
+  }
+}
+
+  .card-info {
+    padding: 20px;
+    h3 { margin: 0; font-size: 1.2rem; }
+    p { color: #888; font-size: 0.85rem; margin: 10px 0 20px; height: 40px; }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .precio { font-size: 1.4rem; font-weight: 800; }
+      
+      .btn-add {
+        background: $primary-yellow;
+        border: none;
+        width: 45px; height: 45px;
+        border-radius: 15px;
+        font-size: 1.5rem;
+        cursor: pointer;
+        &:hover { background: darken($primary-yellow, 10%); }
+      }
+    }
+  }
+}
+
+.loading-msg { text-align: center; grid-column: 1 / -1; padding: 50px; }

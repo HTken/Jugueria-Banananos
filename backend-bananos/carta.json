@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Jugo Especial Bananos",
+    "precio": 16.00,
+    "categoria": "Jugos Especiales",
+    "descripcion": "Leche, huevo, malta, algarrobina y frutas de la estación.",
+    "imagen": "jugoEspecial.png"
+  },
+  {
+    "nombre": "Surtido de Frutas",
+    "precio": 10.00,
+    "categoria": "Jugos Simples",
+    "descripcion": "Combinación clásica de papaya, piña y plátano.",
+    "imagen": "surtidoFrutas.jpg"
+  },
+  {
+    "nombre": "Jugo de Fresa con Leche",
+    "precio": 12.00,
+    "categoria": "Jugos con Leche",
+    "descripcion": "Fresas seleccionadas con leche evaporada fresca.",
+    "imagen": "fresaLeche.jpg"
+  },
+  {
+    "nombre": "Sándwich de Pollo Especial",
+    "precio": 8.50,
+    "categoria": "Sándwiches",
+    "descripcion": "Pollo deshilachado, apio, mayonesa de la casa y papas al hilo.",
+    "imagen": "sandwichPollo.jpg"
+  },
+  {
+    "nombre": "Triple Clásico",
+    "precio": 7.00,
+    "categoria": "Sándwiches",
+    "descripcion": "Palta, tomate y huevo.",
+    "imagen": "tripleClasico.jpg"
+  },
+  {
+    "nombre": "Ensalada de Frutas Grande",
+    "precio": 14.00,
+    "categoria": "Postres",
+    "descripcion": "Variedad de frutas picadas, yogurt, cereal y miel.",
+    "imagen": "ensaladaFrutas.jpg"
+  }
+]
